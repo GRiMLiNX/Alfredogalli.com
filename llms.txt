@@ -1,0 +1,39 @@
+# Alfredo Galli
+
+> Alfredo Galli leads community, growth and partnerships in Web3 and designs and runs AI agents in production. He is based in Dubai, UAE, and is open to new roles: Head of Community, Ecosystem, Partnerships, Growth, Marketing or AI Innovation in Web3, crypto, fintech and AI, on-site, hybrid or remote.
+
+Also known as GRiM (@GRIMLINX on X). Languages: English and Italian (native), French (limited working proficiency). Before Web3 he spent more than ten years at Apple in account management.
+
+## Experience
+
+- mb.io (MultiBank Group's Web3 arm), Head of Community & AI Innovation, 2025 to 2026, Dubai: owned the community across Telegram, Discord and X, wrote the community policy and enforcement standard, and from September 2026 also led marketing and the content team. Shipped an autonomous moderation agent that ran the main Telegram community around the clock from launch, and an event CRM of around 9,000 deduplicated, enriched contacts ranked A to D that became the sales and partnerships CRM. One event became 40 tracked partnership and OTC conversations. Built internal apps for operations, compliance, legal and governance teams.
+- Independent Web3 consultant, growth, partnerships and media, Jun 2023 to Nov 2025: WARP Chain (Growth & Partnerships Lead; Capital Guilds Program with 50+ gaming guilds and more than 5,000 players; host of the weekly show No Cap Gaming), Chips.gg (Streamer Partnerships Manager, ran a $300K monthly budget), Mixie (Chief of Staff and Head of Operations), Temple Media (co-founder, livestream coverage), Web3X (show host).
+- EUSIDER S.p.A., Sales Project Manager and ICT Officer, Apr 2020 to Oct 2021, Italy.
+- Apple, Account Manager, Aug 2009 to Mar 2020, Milan, Italy.
+
+## What he builds
+
+- Autonomous community agents for Telegram and Discord that read thread history and catch multi-step scams, with deterministic rules underneath and fail-closed paths.
+- Operator dashboards: live enforcement feed, appeals, service health and member risk, with humans reviewing only uncertain cases.
+- Compliance guardrails on every surface a bot speaks through.
+- Deal-flow agents that keep each deal's stage, urgency and next action current.
+- CRMs built from raw lists: deduplicated, enriched through a multi-model waterfall, ranked A to D.
+- Internal apps, marketing intelligence dashboards, knowledge automation, execution plans and board-level business cases.
+
+## Speaking
+
+Panels at Consensus Hong Kong, Philippine Blockchain Week, RWA Summit Dubai and Istanbul Blockchain Week; host of the Bitcoin Pizza Day event.
+
+## Toolkit
+
+- LLM systems: MiniMax, Claude, Grok, Gemini, Ollama; multi-model ensembles, fallback chains, structured output, guardrails, retrieval with pgvector.
+- Data: PostgreSQL, Prisma, Redis and BullMQ, entity resolution, enrichment waterfalls, scoring models.
+- App and infra: React, Next.js, TypeScript, Fastify, NestJS, Tailwind, Docker, nginx, Linux VPS operations.
+
+## Links
+
+- [Website](https://alfredogalli.com/): capabilities, experience, speaking and contact
+- [LinkedIn](https://www.linkedin.com/in/alfredogalli83)
+- [X, @GRIMLINX](https://x.com/GRIMLINX)
+- [Community CV, PDF](https://alfredogalli.com/cv/Alfredo_Galli_CV_Community.pdf)
+- [AI CV, PDF](https://alfredogalli.com/cv/Alfredo_Galli_CV_AI.pdf)
