@@ -36,7 +36,7 @@ Agents and automations he designs, ships and runs himself:
 
 ## Toolkit
 
-- LLM systems: Claude, Gemini, Grok, MiniMax and Ollama, with fallbacks, guardrails and retrieval.
+- LLM systems: hands-on with almost every current model, including Claude, GPT, Gemini, Grok and MiniMax, plus open models through Ollama; combined with fallbacks, guardrails and retrieval.
 - Agents: Telegram and Discord agents, deal-tracking agents and scheduled automations that monitor and recover themselves.
 - Data: PostgreSQL and Redis, data cleaning, enrichment and scoring.
 - App and infra: React, Next.js, TypeScript, Node.js, Tailwind, Docker, Linux servers.
