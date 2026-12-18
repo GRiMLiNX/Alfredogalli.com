@@ -6,8 +6,8 @@ Also known as GRiM (@GRIMLINX on X). Languages: English and Italian (native), Fr
 
 ## Experience
 
-- mb.io (MultiBank Group's Web3 arm), Head of Community & AI Innovation, 2025 to 2026, Dubai: owned the community across Telegram, Discord and X, wrote the community policy and enforcement standard, and from September 2026 also led marketing and the content team. Shipped an autonomous moderation agent that ran the main Telegram community around the clock from launch, and the CRM that sales and partnerships ran on. One event became 40 partnership and OTC conversations. Built internal apps for operations, compliance, legal and governance teams.
-- Independent Web3 consultant, growth, partnerships and media, Jun 2023 to Nov 2025: WARP Chain (Growth & Partnerships Lead; Capital Guilds Program with 50+ gaming guilds and more than 5,000 players; host of the weekly show No Cap Gaming), Chips.gg (Streamer Partnerships Manager, ran a $300K monthly budget), Mixie (Chief of Staff and Head of Operations), Temple Media (co-founder, livestream coverage), Web3X (show host).
+- mb.io (MultiBank Group's Web3 arm), Head of Community & AI Innovation, Dec 2025 to Dec 2026, Dubai: owned the community across Telegram, Discord and X, wrote the community policy and enforcement standard, and from September 2026 also led marketing and the content team. Shipped an autonomous moderation agent that ran the main Telegram community around the clock from launch, and the CRM that sales and partnerships ran on. One event became 40 partnership and OTC conversations. Built internal apps for operations, compliance, legal and governance teams.
+- Independent Web3 consultant, growth, partnerships and media, Jun 2023 to Nov 2025: WARP Chain (Growth & Partnerships Lead; Capital Guilds Program with 50+ gaming guilds and more than 5,000 players; host of the weekly show No Cap Gaming), Chips.gg (Streamer Partnerships Manager, ran a $300K monthly budget), Mixie (Chief of Staff and Head of Operations; hosted and produced a year of shows, several a day), Temple Media (co-founder, livestream coverage), Web3X (show host).
 - EUSIDER S.p.A., Sales Project Manager and ICT Officer, Apr 2020 to Oct 2021, Italy.
 - Apple, Account Manager, Aug 2009 to Mar 2020, Milan, Italy.
 
@@ -20,9 +20,9 @@ Also known as GRiM (@GRIMLINX on X). Languages: English and Italian (native), Fr
 - CRMs built from raw contact lists for sales and partnerships.
 - Internal apps, marketing intelligence dashboards, knowledge automation, execution plans and board-level business cases.
 
-## Speaking
+## Events
 
-Panels at Consensus Hong Kong, Philippine Blockchain Week, RWA Summit Dubai and Istanbul Blockchain Week; host of the Bitcoin Pizza Day event.
+On stage at Philippine Blockchain Week. Coordinated the mb.io team when the company sponsored Istanbul Blockchain Week. Attended Consensus Hong Kong, RWA Summit Dubai, Token2049 and Paris Blockchain Week.
 
 ## Toolkit
 
@@ -32,7 +32,7 @@ Panels at Consensus Hong Kong, Philippine Blockchain Week, RWA Summit Dubai and 
 
 ## Links
 
-- [Website](https://alfredogalli.com/): capabilities, experience, speaking and contact
+- [Website](https://alfredogalli.com/): capabilities, experience, events and contact
 - [LinkedIn](https://www.linkedin.com/in/alfredogalli83)
 - [X, @GRIMLINX](https://x.com/GRIMLINX)
 - [Community CV, PDF](https://alfredogalli.com/cv/Alfredo_Galli_CV_Community.pdf)
