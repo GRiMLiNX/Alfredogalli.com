@@ -1117,3 +1117,119 @@ body:has(> .lost) { display: flex; flex-direction: column; min-height: 100svh; }
   .contact, .foot { background: none; color: var(--ink); }
   .section--tint { background: none; }
 }
+
+/* ---------- three practices (Fig. 1) ---------- */
+
+.tri__body { display: grid; gap: 28px; padding: clamp(16px, 2.2vw, 28px); }
+.tri__cell {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  padding: 18px 20px 14px;
+  border: 1.25px solid var(--ink);
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--ink);
+  text-decoration: none;
+  transition-property: border-color, background-color;
+  transition-duration: 0.3s;
+  transition-timing-function: var(--ease);
+}
+.tri__cell:hover,
+.tri__cell:focus-visible {
+  border-color: var(--signal);
+  background: color-mix(in oklab, var(--signal) 6%, var(--paper));
+}
+/* wires between the boxes, drawn like the ones in Fig. 2 */
+.tri__cell + .tri__cell::before {
+  content: "";
+  position: absolute;
+  left: 50%; top: -29px;
+  width: 1.25px; height: 22px;
+  background: var(--ink-2);
+}
+.tri__cell + .tri__cell::after {
+  content: "";
+  position: absolute;
+  left: 50%; top: -10px;
+  margin-left: -3.9px;
+  border: 4.5px solid transparent;
+  border-top: 8px solid var(--ink-2);
+  border-bottom: 0;
+}
+.tri__top { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 6px; }
+.tri__glyph {
+  width: 96px; height: 48px;
+  overflow: visible;
+  fill: var(--paper);
+  stroke: var(--ink);
+  stroke-width: 1.25;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.tri__glyph path { fill: none; stroke: var(--ink-2); }
+.tri-node { fill: var(--paper); }
+.tri-dot { fill: var(--signal); stroke: var(--paper); stroke-width: 2; }
+.tri__no, .head__no {
+  font-size: 14px;
+  font-weight: 600;
+  font-stretch: 88%;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  color: var(--signal-ink);
+  font-variant-numeric: tabular-nums;
+}
+.tri__title {
+  font-size: clamp(1.375rem, 1.1rem + 0.8vw, 1.625rem);
+  font-weight: 500;
+  font-stretch: 96%;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+.tri__text { font-size: 15px; line-height: 1.5; color: var(--ink-2); }
+.tri__list { display: grid; margin-top: 6px; font-size: 14px; line-height: 1.4; color: var(--ink); }
+.tri__list span { padding: 8px 0; border-top: 1px solid var(--rule); }
+.tri__pulse { background: var(--signal); }
+
+@media (min-width: 75em) {
+  .tri__body { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 44px; padding: 28px 32px; }
+  .tri__cell { padding: 22px 24px 16px; }
+  .tri__cell + .tri__cell::before { left: -45px; top: 50%; width: 36px; height: 1.25px; }
+  .tri__cell + .tri__cell::after {
+    left: -10px; top: 50%;
+    margin: -4.5px 0 0;
+    border: 4.5px solid transparent;
+    border-left: 8px solid var(--ink-2);
+    border-right: 0;
+  }
+}
+/* the readout line is long, so it sits under the caption until there is room for both */
+@media (max-width: 74.99em) { .tri .fig__readout { display: none; } }
+
+/* proof figures in the hero title block */
+.tblock--stats .tblock__cell {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  gap: 6px;
+  padding: 16px 16px 16px;
+}
+.tblock--stats dd {
+  margin: 0;
+  font-size: clamp(1.75rem, 1.2rem + 1.7vw, 2.5rem);
+  font-weight: 500;
+  font-stretch: 96%;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+}
+.tblock--stats dt { line-height: 1.35; }
+
+/* numbered section heads for the three practices */
+.head__no { display: block; margin-bottom: 14px; letter-spacing: 0.02em; }
+
+/* Fig. 2 sits across the top of How I build */
+@media (min-width: 56.25em) {
+  .how__fig { grid-column: 1 / -1; margin-bottom: 24px; }
+}

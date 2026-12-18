@@ -1,8 +1,14 @@
 # Alfredo Galli
 
-> Alfredo Galli designs and runs AI agents and LLM systems in production: working systems for community, compliance, sales, partnerships, operations and marketing teams. Most recently he was Head of Community & AI Innovation at mb.io, MultiBank Group's Web3 arm, after more than ten years at Apple. He is based in Dubai, UAE, and open to new roles in AI innovation, community, ecosystem, partnerships, growth or marketing across Web3, crypto, fintech and AI, on-site, hybrid or remote.
+> Alfredo Galli works across partnerships, community and AI in Web3 and fintech: he originates partnership and OTC deals at industry events, runs communities on Telegram, Discord and X, and designs and runs the AI agents and tools behind both. Most recently he was Head of Community & AI Innovation at mb.io, MultiBank Group's Web3 arm, after more than ten years at Apple. He is based in Dubai, UAE, and open to new roles in partnerships, community, ecosystem, growth, marketing or AI innovation across Web3, crypto, fintech and AI, on-site, hybrid or remote.
 
 Also known as GRiM (@GRIMLINX on X). Languages: English and Italian (native), French (limited working proficiency). Last updated December 2026.
+
+## What he does
+
+- Partnerships: partnership and OTC deal origination at industry events, chain and ecosystem partners, creator and sponsorship deals, and more than ten years of business accounts at Apple.
+- Community: community operations and policy on Telegram, Discord and X, guild programmes, live shows and media, events, and marketing and content leadership.
+- AI: the agents and tools behind both, listed below.
 
 ## What he builds
 
@@ -50,7 +56,7 @@ Agents and automations he designs, ships and runs himself:
 
 ## Links
 
-- [Website](https://alfredogalli.com/): what he builds, how he builds, experience, toolkit, events and contact
+- [Website](https://alfredogalli.com/): partnerships, community, AI, how he builds, experience, events, toolkit and contact
 - [LinkedIn](https://www.linkedin.com/in/alfredogalli83)
 - [X, @GRIMLINX](https://x.com/GRIMLINX)
 - [AI CV, PDF](https://alfredogalli.com/cv/Alfredo_Galli_CV_AI.pdf)
