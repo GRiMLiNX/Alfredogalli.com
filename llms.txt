@@ -1,39 +1,57 @@
 # Alfredo Galli
 
-> Alfredo Galli leads community, growth and partnerships in Web3 and designs and runs AI agents in production. He is based in Dubai, UAE, and is open to new roles: Head of Community, Ecosystem, Partnerships, Growth, Marketing or AI Innovation in Web3, crypto, fintech and AI, on-site, hybrid or remote.
+> Alfredo Galli designs and runs AI agents and LLM systems in production: working systems for community, compliance, sales, partnerships, operations and marketing teams. Most recently he was Head of Community & AI Innovation at mb.io, MultiBank Group's Web3 arm, after more than ten years at Apple. He is based in Dubai, UAE, and open to new roles in AI innovation, community, ecosystem, partnerships, growth or marketing across Web3, crypto, fintech and AI, on-site, hybrid or remote.
 
-Also known as GRiM (@GRIMLINX on X). Languages: English and Italian (native), French (limited working proficiency). Before Web3 he spent more than ten years at Apple in account management.
-
-## Experience
-
-- mb.io (MultiBank Group's Web3 arm), Head of Community & AI Innovation, Dec 2025 to Dec 2026, Dubai: owned the community across Telegram, Discord and X, wrote the community policy and enforcement standard, and from September 2026 also led marketing and the content team. Shipped an autonomous moderation agent that ran the main Telegram community around the clock from launch, and the CRM that sales and partnerships ran on. One event became 40 partnership and OTC conversations. Built internal apps for operations, compliance, legal and governance teams.
-- Independent Web3 consultant, growth, partnerships and media, Jun 2023 to Nov 2025: WARP Chain (Growth & Partnerships Lead; Capital Guilds Program with 50+ gaming guilds and more than 5,000 players; host of the weekly show No Cap Gaming), Chips.gg (Streamer Partnerships Manager, ran a $300K monthly budget), Mixie (Chief of Staff and Head of Operations; hosted and produced the company's show programme for a full year, multiple broadcasts a day), Temple Media (co-founder, livestream coverage), Web3X (show host).
-- EUSIDER S.p.A., Sales Project Manager and ICT Officer, Apr 2020 to Oct 2021, Italy.
-- Apple, Account Manager, Aug 2009 to Mar 2020, Milan, Italy.
+Also known as GRiM (@GRIMLINX on X). Languages: English and Italian (native), French (limited working proficiency). Last updated December 2026.
 
 ## What he builds
 
-- AI agents that keep Telegram and Discord communities safe around the clock.
+Agents and automations he designs, ships and runs himself:
+
+- AI agents that keep Telegram and Discord communities safe around the clock and stop scams before they spread.
 - Operator dashboards, so the team only steps in when a case needs a person.
-- Compliance guardrails on every surface a bot speaks through.
+- Compliance guardrails on every surface a bot speaks through, so it stays within what the company can say.
 - Deal-flow agents that keep every deal's status and next step up to date.
 - CRMs built from raw contact lists for sales and partnerships.
-- Internal apps, marketing intelligence dashboards, knowledge automation, execution plans and board-level business cases.
+- Internal apps: task management with automated reminders, partner onboarding and case tracking.
+- Marketing intelligence: campaign dashboards and live trend tracking.
+- Knowledge automation, execution plans, performance dashboards and board-level business cases.
 
-## Events
+## How he builds
 
-On stage at Philippine Blockchain Week. Coordinated the mb.io team when the company sponsored Istanbul Blockchain Week. Attended Consensus Hong Kong, RWA Summit Dubai, Token2049 and Paris Blockchain Week.
+- Agents read the whole conversation, not one message at a time.
+- Several AI models do the work, with a backup if one fails.
+- Every reply is checked against the company's rules before it goes out.
+- Fixed rules sit under the AI; when something is unclear, it stops instead of guessing.
+- The team only sees the cases the agent is unsure about, with the evidence attached.
+- Agents monitor and recover themselves and run around the clock.
+- Code review and security checks before anything ships.
+
+## Experience
+
+- mb.io (MultiBank Group's Web3 arm), Head of Community & AI Innovation, Dec 2025 to Dec 2026, Dubai: designed and shipped the autonomous moderation agent that ran the main Telegram community around the clock from launch; built the CRM that sales and partnerships ran on; built internal apps for the operations, compliance, legal and governance teams across MultiBank Group. Owned the community across Telegram, Discord and X and wrote the community policy and enforcement standard. From September 2026 also led marketing and its content team. One event became 40 partnership and OTC conversations, reported directly to the chairman and C-suite.
+- Independent Web3 consultant, growth, partnerships and media, Jun 2023 to Nov 2025: WARP Chain (Growth & Partnerships Lead; Capital Guilds Program with 50+ gaming guilds and more than 5,000 players; host of the weekly show No Cap Gaming), Chips.gg (Streamer Partnerships Manager, ran a $300K monthly budget), Mixie (Chief of Staff and Head of Operations; hosted and produced the company's show programme for a full year, running multiple broadcasts a day on its official account), Temple Media (co-founder, livestream coverage), Web3X (show host).
+- EUSIDER S.p.A., Sales Project Manager and ICT Officer, Apr 2020 to Oct 2021, Italy: delivered the group's e-commerce platform and a sales commission app.
+- Apple, Account Manager, Aug 2009 to Mar 2020, Milan, Italy.
 
 ## Toolkit
 
 - LLM systems: Claude, Gemini, Grok, MiniMax and Ollama, with fallbacks, guardrails and retrieval.
+- Agents: Telegram and Discord agents, deal-tracking agents and scheduled automations that monitor and recover themselves.
 - Data: PostgreSQL and Redis, data cleaning, enrichment and scoring.
 - App and infra: React, Next.js, TypeScript, Node.js, Tailwind, Docker, Linux servers.
 
+## Events
+
+- Philippine Blockchain Week: on stage.
+- Istanbul Blockchain Week: coordinated the mb.io team when the company sponsored the event.
+- Consensus Hong Kong and RWA Summit Dubai: attended for mb.io.
+- Token2049 and Paris Blockchain Week: attended, 2023 to 2025.
+
 ## Links
 
-- [Website](https://alfredogalli.com/): capabilities, experience, events and contact
+- [Website](https://alfredogalli.com/): what he builds, how he builds, experience, toolkit, events and contact
 - [LinkedIn](https://www.linkedin.com/in/alfredogalli83)
 - [X, @GRIMLINX](https://x.com/GRIMLINX)
-- [Community CV, PDF](https://alfredogalli.com/cv/Alfredo_Galli_CV_Community.pdf)
 - [AI CV, PDF](https://alfredogalli.com/cv/Alfredo_Galli_CV_AI.pdf)
+- [Community CV, PDF](https://alfredogalli.com/cv/Alfredo_Galli_CV_Community.pdf)

@@ -1,14 +1,26 @@
 {
   "name": "Alfredo Galli",
   "short_name": "A. Galli",
-  "description": "Community, growth and partnerships in Web3. AI agents in production. Dubai based and open to new roles.",
+  "description": "Designs and runs AI agents and LLM systems in production. Dubai based and open to new roles.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#f5f7f9",
-  "theme_color": "#1340b8",
+  "background_color": "#f9fafb",
+  "theme_color": "#f9fafb",
   "icons": [
-    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
   ]
 }
