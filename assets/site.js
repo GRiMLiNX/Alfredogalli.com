@@ -85,43 +85,96 @@
 
   d.querySelectorAll("[data-mail-text]").forEach((el) => { el.textContent = address; });
 
-  /* ---------- agent panel: plays five messages once, Skip settles everything ---------- */
+  /* ---------- demo panel: three systems as tabs; each plays its rows once ---------- */
 
-  const panel = d.querySelector("[data-arrivals]");
-  const rows = panel ? Array.from(panel.querySelectorAll("tr[data-step]")) : [];
-  const ctrl = panel ? panel.querySelector("[data-replay]") : null;
-  const ctrlLabel = ctrl ? ctrl.querySelector("[data-replay-label]") : null;
-  let run = 0;
-  let playing = false;
-  let io = null;
-  const setCtrl = (on) => { playing = on; if (ctrlLabel) ctrlLabel.textContent = on ? "Skip" : "Replay"; };
-  const finish = () => { rows.forEach((r) => r.classList.remove("is-now", "is-wait")); setCtrl(false); };
-  const play = async () => {
-    if (io) { io.disconnect(); io = null; } // a manual start ends the wait for the scroll trigger
-    const id = ++run;
-    const live = () => id === run;
-    setCtrl(true);
-    rows.forEach((r) => { r.classList.add("is-wait"); r.classList.remove("is-now"); });
-    for (const row of rows) {
-      if (!live()) return;
-      row.classList.add("is-now");
-      await wait(900);
-      if (!live()) return;
-      row.classList.remove("is-wait");
-      await wait(700);
-      if (!live()) return;
-      row.classList.remove("is-now");
+  const demo = d.querySelector("[data-demo]");
+  if (demo) {
+    const panels = Array.from(demo.querySelectorAll('[role="tabpanel"]'));
+    const tabs = Array.from(demo.querySelectorAll('[role="tab"]'));
+    const tablist = demo.querySelector("[data-tabs]");
+    let io = null;
+
+    // one player per panel; starting one cancels the others
+    const players = new Map();
+    let token = 0;
+    panels.forEach((panel) => {
+      const rows = Array.from(panel.querySelectorAll("tr[data-step]"));
+      const ctrl = panel.querySelector("[data-replay]");
+      const label = ctrl ? ctrl.querySelector("[data-replay-label]") : null;
+      const state = { playing: false, played: false };
+      const setCtrl = (on) => { state.playing = on; if (label) label.textContent = on ? "Skip" : "Replay"; };
+      const finish = () => { rows.forEach((r) => r.classList.remove("is-now", "is-wait")); setCtrl(false); };
+      const play = async () => {
+        if (io) { io.disconnect(); io = null; } // any start ends the wait for the scroll trigger
+        const id = ++token;
+        const live = () => id === token;
+        players.forEach((p) => { if (p !== player) p.finish(); });
+        state.played = true;
+        setCtrl(true);
+        rows.forEach((r) => { r.classList.add("is-wait"); r.classList.remove("is-now"); });
+        for (const row of rows) {
+          if (!live()) return;
+          row.classList.add("is-now");
+          await wait(900);
+          if (!live()) return;
+          row.classList.remove("is-wait");
+          await wait(700);
+          if (!live()) return;
+          row.classList.remove("is-now");
+        }
+        if (live()) setCtrl(false);
+      };
+      const player = { play, finish, state };
+      players.set(panel, player);
+      if (ctrl && !reduce) {
+        ctrl.hidden = false;
+        ctrl.addEventListener("click", () => { if (state.playing) { token += 1; finish(); } else { play(); } });
+      }
+    });
+
+    // tabs (arrow keys move between them, as the ARIA tabs pattern expects)
+    const select = (tab, focus) => {
+      tabs.forEach((t) => {
+        const on = t === tab;
+        t.setAttribute("aria-selected", on ? "true" : "false");
+        t.tabIndex = on ? 0 : -1;
+        const panel = d.getElementById(t.getAttribute("aria-controls"));
+        if (panel) panel.hidden = !on;
+      });
+      if (focus) tab.focus();
+      // switching tabs stops whatever was playing, then plays the new tab once
+      token += 1;
+      players.forEach((pl) => pl.finish());
+      const p = players.get(d.getElementById(tab.getAttribute("aria-controls")));
+      if (p && !reduce && !p.state.played) p.play();
+    };
+    if (tablist && tabs.length) {
+      tablist.hidden = false;
+      tabs.forEach((t, i) => {
+        t.addEventListener("click", () => select(t, false));
+        t.addEventListener("keydown", (e) => {
+          let n = null;
+          if (e.key === "ArrowRight") n = tabs[(i + 1) % tabs.length];
+          else if (e.key === "ArrowLeft") n = tabs[(i - 1 + tabs.length) % tabs.length];
+          else if (e.key === "Home") n = tabs[0];
+          else if (e.key === "End") n = tabs[tabs.length - 1];
+          if (n) { e.preventDefault(); select(n, true); }
+        });
+      });
+      // show only the first panel until the visitor picks another
+      tabs.forEach((t, i) => { const p = d.getElementById(t.getAttribute("aria-controls")); if (p) p.hidden = i !== 0; });
     }
-    if (live()) setCtrl(false);
-  };
-  if (ctrl && !reduce) {
-    ctrl.hidden = false;
-    ctrl.addEventListener("click", () => { if (playing) { run += 1; finish(); } else { play(); } });
-    if ("IntersectionObserver" in window) {
+
+    // the first panel plays once when the demo scrolls into view
+    if (!reduce && "IntersectionObserver" in window && panels[0]) {
       io = new IntersectionObserver((entries) => {
-        if (entries.some((e) => e.isIntersecting && e.intersectionRatio >= 0.4)) play();
-      }, { threshold: 0.4 });
-      io.observe(panel);
+        if (entries.some((e) => e.isIntersecting)) {
+          const visible = panels.find((p) => !p.hidden) || panels[0];
+          io.disconnect(); io = null;
+          players.get(visible).play();
+        }
+      }, { rootMargin: "0px 0px -35% 0px" }); // starts once the panel's top reaches the upper part of the screen
+      io.observe(demo);
     }
   }
 

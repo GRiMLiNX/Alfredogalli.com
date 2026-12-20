@@ -147,7 +147,7 @@
       <ul class="results__list">
         <li><b>40 partnership and OTC conversations</b> from a single event, reported to the chairman and C-suite.</li>
         <li><b>Round-the-clock moderation</b> run by AI agents I built, with people stepping in only on the hard cases.</li>
-        <li><b>50+ gaming guilds and 5,000+ players</b> brought in through the guild programme I designed for WARP Chain.</li>
+        <li><b>50+ gaming guilds and 5 million players</b> brought in through the guild programme I designed for WARP Chain.</li>
         <li><b>$300K a month</b> in streamer partnerships managed at Chips.gg.</li>
       </ul>
     </div>
@@ -194,35 +194,88 @@
     <div class="wrap">
       <div class="section-head section-head--stack">
         <h2 class="section-title" id="ai-title">AI in practice</h2>
-        <p class="section-lede">How the community agents I built handle a message, shown with five demo messages.</p>
+        <p class="section-lede">Three systems I built and ran, shown with demo data: the community agent, the deal-flow CRM and the knowledge base behind them.</p>
       </div>
 
       <div class="ai__grid">
-        <div class="panel" data-arrivals>
-          <div class="panel__head">
-            <p class="panel__title"><span class="dot" aria-hidden="true"></span>Moderation agent</p>
-            <button class="btn btn--quiet btn--sm" type="button" data-replay hidden><svg class="icon" aria-hidden="true"><use href="#i-replay"/></svg><span data-replay-label>Replay</span></button>
+        <div class="panel" data-demo>
+          <div class="panel__tabs" role="tablist" aria-label="Systems" data-tabs hidden>
+            <button type="button" role="tab" id="tab-community" aria-controls="demo-community" aria-selected="true">Community agent</button>
+            <button type="button" role="tab" id="tab-crm" aria-controls="demo-crm" aria-selected="false" tabindex="-1">Deal-flow CRM</button>
+            <button type="button" role="tab" id="tab-knowledge" aria-controls="demo-knowledge" aria-selected="false" tabindex="-1">Knowledge base</button>
           </div>
-          <table class="feed">
-            <caption class="sr">Demo: five messages and how the agent handled each</caption>
-            <thead><tr><th scope="col">Channel</th><th scope="col">Message</th><th scope="col">Outcome</th></tr></thead>
-            <tbody>
-              <tr data-step><td class="feed__ch">Telegram</td><td class="feed__msg">Where can I read the fee schedule?</td><td class="feed__out"><span class="tag tag--go">Answered</span><span class="feed__why">Official link only</span></td></tr>
-              <tr data-step><td class="feed__ch">Telegram</td><td class="feed__msg">Is the price going to pump this week?</td><td class="feed__out"><span class="tag tag--hold">Reply replaced</span><span class="feed__why">No price talk</span></td></tr>
-              <tr data-step><td class="feed__ch">Discord</td><td class="feed__msg">The same off-topic promo link, posted for the fifth time</td><td class="feed__out"><span class="tag tag--go">Removed</span><span class="feed__why">Handled on its own</span></td></tr>
-              <tr data-step><td class="feed__ch">Telegram</td><td class="feed__msg">I sent a deposit yesterday and it hasn't arrived</td><td class="feed__out"><span class="tag tag--person">To a person</span><span class="feed__why">Evidence attached</span></td></tr>
-              <tr data-step><td class="feed__ch">X</td><td class="feed__msg">A pattern the agent hasn't seen before</td><td class="feed__out"><span class="tag tag--stop">Stopped safely</span><span class="feed__why">Nothing sent</span></td></tr>
-            </tbody>
-          </table>
-          <p class="panel__note">Demo messages. The real systems ran at mb.io, and their data stays there.</p>
-        </div>
 
-        <ul class="principles">
-          <li><b>Context, not keywords.</b> Agents read the whole thread before they act.</li>
-          <li><b>Nothing unchecked goes out.</b> Every reply is tested against what the company can say.</li>
-          <li><b>Safe by default.</b> When something is unclear, the agent stops and hands it to a person with the evidence.</li>
-          <li><b>Always on.</b> Backup models and self-recovery keep it running around the clock.</li>
-        </ul>
+          <div class="demo" id="demo-community" role="tabpanel" aria-labelledby="tab-community" tabindex="0">
+            <div class="panel__head">
+              <p class="panel__title"><span class="dot" aria-hidden="true"></span>Community agent</p>
+              <button class="btn btn--quiet btn--sm" type="button" data-replay hidden><svg class="icon" aria-hidden="true"><use href="#i-replay"/></svg><span data-replay-label>Replay</span></button>
+            </div>
+            <table class="feed">
+              <caption class="sr">Demo: five messages and how the community agent handled each</caption>
+              <thead><tr><th scope="col">Channel</th><th scope="col">Message</th><th scope="col">Outcome</th></tr></thead>
+              <tbody>
+                <tr data-step><td class="feed__ch">Telegram</td><td class="feed__msg">Where can I read the fee schedule?</td><td class="feed__out"><span class="tag tag--go">Answered</span><span class="feed__why">Official link only</span></td></tr>
+                <tr data-step><td class="feed__ch">Telegram</td><td class="feed__msg">Is the price going to pump this week?</td><td class="feed__out"><span class="tag tag--hold">Reply replaced</span><span class="feed__why">No price talk</span></td></tr>
+                <tr data-step><td class="feed__ch">Discord</td><td class="feed__msg">The same off-topic promo link, posted for the fifth time</td><td class="feed__out"><span class="tag tag--go">Removed</span><span class="feed__why">Handled on its own</span></td></tr>
+                <tr data-step><td class="feed__ch">Telegram</td><td class="feed__msg">I sent a deposit yesterday and it hasn't arrived</td><td class="feed__out"><span class="tag tag--person">To a person</span><span class="feed__why">Evidence attached</span></td></tr>
+                <tr data-step><td class="feed__ch">X</td><td class="feed__msg">A pattern the agent hasn't seen before</td><td class="feed__out"><span class="tag tag--stop">Stopped safely</span><span class="feed__why">Nothing sent</span></td></tr>
+              </tbody>
+            </table>
+            <ul class="demo__points">
+              <li><b>Context, not keywords.</b> Agents read the whole thread before they act.</li>
+              <li><b>Nothing unchecked goes out.</b> Every reply is tested against what the company can say.</li>
+              <li><b>Safe by default.</b> When something is unclear, the agent stops and hands it to a person with the evidence.</li>
+            </ul>
+          </div>
+
+          <div class="demo" id="demo-crm" role="tabpanel" aria-labelledby="tab-crm" tabindex="0">
+            <div class="panel__head">
+              <p class="panel__title"><span class="dot" aria-hidden="true"></span>Deal-flow CRM</p>
+              <button class="btn btn--quiet btn--sm" type="button" data-replay hidden><svg class="icon" aria-hidden="true"><use href="#i-replay"/></svg><span data-replay-label>Replay</span></button>
+            </div>
+            <table class="feed">
+              <caption class="sr">Demo: how the CRM turns event contacts and deal chats into a live pipeline</caption>
+              <thead><tr><th scope="col">Input</th><th scope="col">What came in</th><th scope="col">What the CRM did</th></tr></thead>
+              <tbody>
+                <tr data-step><td class="feed__ch">Event list</td><td class="feed__msg">Raw registrant export from a conference</td><td class="feed__out"><span class="tag tag--go">Cleaned and merged</span><span class="feed__why">One record per person</span></td></tr>
+                <tr data-step><td class="feed__ch">Contact</td><td class="feed__msg">A new contact with missing details</td><td class="feed__out"><span class="tag tag--go">Enriched and scored</span><span class="feed__why">Ready for sales</span></td></tr>
+                <tr data-step><td class="feed__ch">Deal chat</td><td class="feed__msg">"Send the terms over and we'll review them next week"</td><td class="feed__out"><span class="tag tag--person">Stage moved</span><span class="feed__why">Next step: send terms</span></td></tr>
+                <tr data-step><td class="feed__ch">Deal chat</td><td class="feed__msg">"We need this signed before the end of the month"</td><td class="feed__out"><span class="tag tag--hold">Urgency raised</span><span class="feed__why">Next step updated</span></td></tr>
+                <tr data-step><td class="feed__ch">Event</td><td class="feed__msg">Conversations opened at a single conference</td><td class="feed__out"><span class="tag tag--go">40 tracked</span><span class="feed__why">Each with its next step</span></td></tr>
+              </tbody>
+            </table>
+            <ul class="demo__points">
+              <li><b>Built from raw lists.</b> Event registrants became a clean, enriched base that sales and partnerships worked from.</li>
+              <li><b>The agent keeps it current.</b> It reads deal chats on Telegram and updates each deal's stage and next step on its own.</li>
+              <li><b>Adopted by the business.</b> It became the CRM the sales and partnerships teams worked from.</li>
+            </ul>
+          </div>
+
+          <div class="demo" id="demo-knowledge" role="tabpanel" aria-labelledby="tab-knowledge" tabindex="0">
+            <div class="panel__head">
+              <p class="panel__title"><span class="dot" aria-hidden="true"></span>Knowledge base</p>
+              <button class="btn btn--quiet btn--sm" type="button" data-replay hidden><svg class="icon" aria-hidden="true"><use href="#i-replay"/></svg><span data-replay-label>Replay</span></button>
+            </div>
+            <table class="feed">
+              <caption class="sr">Demo: how shared knowledge gets captured and reused</caption>
+              <thead><tr><th scope="col">Source</th><th scope="col">What came in</th><th scope="col">What happened</th></tr></thead>
+              <tbody>
+                <tr data-step><td class="feed__ch">Team channel</td><td class="feed__msg">A colleague shares a new AI tool</td><td class="feed__out"><span class="tag tag--go">Captured</span><span class="feed__why">Logged with its source</span></td></tr>
+                <tr data-step><td class="feed__ch">Team channel</td><td class="feed__msg">A tutorial link with no description</td><td class="feed__out"><span class="tag tag--go">Classified</span><span class="feed__why">Filed under its topic</span></td></tr>
+                <tr data-step><td class="feed__ch">Daily sync</td><td class="feed__msg">Everything shared that day</td><td class="feed__out"><span class="tag tag--person">Filed to the tracker</span><span class="feed__why">Sorted by topic</span></td></tr>
+                <tr data-step><td class="feed__ch">My work</td><td class="feed__msg">A correction made during a project</td><td class="feed__out"><span class="tag tag--hold">Saved as a rule</span><span class="feed__why">Kept for every session</span></td></tr>
+                <tr data-step><td class="feed__ch">My work</td><td class="feed__msg">A new project in an area I've worked on before</td><td class="feed__out"><span class="tag tag--go">Notes loaded</span><span class="feed__why">Same knowledge base</span></td></tr>
+              </tbody>
+            </table>
+            <ul class="demo__points">
+              <li><b>Nothing shared gets lost.</b> The group's AI channel was captured, sorted and synced to a shared tracker every day.</li>
+              <li><b>Knowledge compounds.</b> My own base of 8,000+ notes means each project starts from what the last one learned.</li>
+              <li><b>One source of truth.</b> Every model I use reads the same knowledge base, so they all work from the same facts.</li>
+            </ul>
+          </div>
+
+          <p class="panel__note">Demo data written for this page. The real systems ran at mb.io and in my own setup, and their data stays private.</p>
+        </div>
       </div>
 
       <div class="setup" id="setup">
@@ -242,8 +295,7 @@
           </tbody>
         </table>
         <ul class="setup__facts">
-          <li><b>Knowledge that carries over.</b> A shared knowledge base of 8,000+ notes means each project starts from what the last one learned.</li>
-          <li><b>Safe enough for a regulated business.</b> A second model reviews every change, and every commit is scanned for leaked credentials and compromised packages.</li>
+                    <li><b>Safe enough for a regulated business.</b> A second model reviews every change, and every commit is scanned for leaked credentials and compromised packages.</li>
           <li><b>More output without more headcount.</b> Parallel agents take on big jobs, and an independent model checks their work.</li>
         </ul>
       </div>
