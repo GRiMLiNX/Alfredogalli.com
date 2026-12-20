@@ -36,8 +36,9 @@ Agents and automations he designs, ships and runs himself:
 ## His own AI setup
 
 - Several models run as one system, each task routed to the model that does it best: Claude leads and runs tools, GPT through Codex reviews every change, Gemini handles large scans and a second review, MiniMax handles drafts and bulk text, and open models run locally for embeddings and offline jobs.
-- A shared memory of 8,000+ notes and past sessions that every model reads.
-- Hooks pick the right skill for each request, and every commit is scanned for leaked secrets and compromised packages.
+- Knowledge that carries over: decisions, fixes and lessons go into a shared knowledge base of 8,000+ notes that every model works from.
+- Safe enough for a regulated business: a second model reviews every change before it ships, and every commit is scanned for leaked credentials and compromised packages.
+- More output without more headcount: big jobs run as parallel agents, checked by an independent model.
 
 ## Experience
 
