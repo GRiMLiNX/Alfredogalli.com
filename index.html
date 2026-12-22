@@ -35,15 +35,15 @@
 
 <link rel="preload" href="/assets/fonts/archivo-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <script>document.documentElement.classList.add("js")</script>
-<link rel="stylesheet" href="/assets/site.css">
-<script src="/assets/site.js" defer></script>
+<link rel="stylesheet" href="/assets/site.css?v=20261222">
+<script src="/assets/site.js?v=20261222" defer></script>
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
   "url": "https://alfredogalli.com/",
-  "dateModified": "2026-12-20",
+  "dateModified": "2026-12-22",
   "mainEntity": {
     "@type": "Person",
     "@id": "https://alfredogalli.com/#alfredo",
@@ -97,12 +97,23 @@
     <a class="brand" href="#top">Alfredo Galli</a>
     <nav class="nav" aria-label="Sections">
       <ul class="nav__list">
-        <li><a href="#results">Results</a></li>
-        <li><a href="#practices">Practices</a></li>
-        <li><a href="#ai">AI in practice</a></li>
+        <li><a href="#work">What I do</a></li>
+        <li><a href="#ai">AI systems</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#events">On stage</a></li>
       </ul>
     </nav>
+    <details class="menu" data-menu>
+      <summary class="btn btn--quiet btn--sm">Menu</summary>
+      <nav class="menu__sheet" aria-label="Sections, phone menu">
+        <ul>
+          <li><a href="#work">What I do</a></li>
+          <li><a href="#ai">AI systems</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#events">On stage</a></li>
+        </ul>
+      </nav>
+    </details>
     <a class="btn btn--primary btn--sm mast__cta" href="#contact" data-mail><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span>Email me</span></a>
   </div>
 </header>
@@ -113,79 +124,62 @@
 
   <!-- ============ HERO ============ -->
   <section class="hero" id="top" aria-labelledby="name">
-    <div class="wrap hero__grid">
-      <div class="hero__text">
-        <h1 class="hero__name" id="name">Alfredo Galli</h1>
-        <p class="hero__role">Head of Community &amp; AI Innovation</p>
-        <p class="hero__status"><span class="dot" aria-hidden="true"></span>Open to new roles, Dubai, on-site, hybrid or remote</p>
-        <p class="hero__pitch">I open partnerships, build and run communities, and design fully agentic AI systems, automations and dashboards that run a business's work end to end.</p>
-        <p class="hero__lede">Most recently at mb.io, MultiBank Group's Web3 arm, leading community and marketing and the AI behind them.</p>
-        <div class="hero__actions">
-          <a class="btn btn--primary btn--lg" href="#contact" data-mail><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span>Email me</span></a>
-          <button class="btn btn--quiet btn--lg" type="button" data-copy hidden><span class="swap" aria-hidden="true"><svg class="icon swap__a"><use href="#i-copy"/></svg><svg class="icon swap__b"><use href="#i-check"/></svg></span><span data-copy-label>Copy email</span></button>
-        </div>
-        <p class="hero__cvs">
-          <a href="/cv/Alfredo_Galli_CV_Community.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>CV, community roles<span class="sr">, PDF</span></a>
-          <a href="/cv/Alfredo_Galli_CV_AI.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>CV, AI roles<span class="sr">, PDF</span></a>
-        </p>
-      </div>
-
-      <figure class="hero__figure">
-        <img class="hero__photo" src="/assets/alfredo-galli.webp" width="432" height="432" alt="Portrait of Alfredo Galli">
-        <figcaption class="hero__caption">
-          <span><b>mb.io</b>, MultiBank Group, <span class="nowrap">2025 to 2026</span></span>
-          <span><b>Apple</b>, more than ten years</span>
-        </figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <!-- ============ RESULTS ============ -->
-  <section class="results" id="results" aria-labelledby="results-title">
     <div class="wrap">
-      <h2 class="section-title" id="results-title">Selected results</h2>
-      <ul class="results__list">
-        <li><b>40 partnership and OTC conversations</b> from a single event, reported to the chairman and C-suite.</li>
-        <li><b>Round-the-clock moderation</b> run by AI agents I built, with people stepping in only on the hard cases.</li>
-        <li><b>50+ gaming guilds and 5 million players</b> brought in through the guild programme I designed for WARP Chain.</li>
-        <li><b>$300K a month</b> in streamer partnerships managed at Chips.gg.</li>
+      <div class="hero__grid">
+        <h1 class="hero__claim" id="name"><span class="hero__me">I'm Alfredo Galli.</span> I open partnerships, build communities and ship the AI behind both.</h1>
+        <img class="hero__photo" src="/assets/alfredo-galli.webp" width="432" height="432" alt="Portrait of Alfredo Galli">
+        <div class="hero__text">
+          <p class="hero__lede">Most recently I was Head of Community &amp; AI Innovation at mb.io, MultiBank Group's Web3 arm, and before Web3 I spent more than ten years at Apple.</p>
+          <p class="hero__status"><span class="dot" aria-hidden="true"></span>Open to new roles in Dubai, on-site, hybrid or remote</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--lg" href="#contact" data-mail><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span>Email me</span></a>
+            <a class="btn btn--quiet btn--lg" href="https://www.linkedin.com/in/alfredogalli83" rel="me noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-in"/></svg><span>LinkedIn</span><span class="sr"> (opens in a new tab)</span></a>
+          </div>
+          <p class="hero__cvs">
+            <a href="/cv/Alfredo_Galli_CV_Community.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>Community and partnerships CV<span class="sr">, PDF</span></a>
+            <a href="/cv/Alfredo_Galli_CV_AI.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>AI CV<span class="sr">, PDF</span></a>
+          </p>
+        </div>
+      </div>
+      <ul class="proof" aria-label="Selected results">
+        <li><b>40 partnership and OTC conversations</b> from a single event.</li>
+        <li><b>5 million players and 50+ gaming guilds</b> brought in through the programme I designed for WARP Chain.</li>
+        <li><b>Round-the-clock moderation</b> by AI agents I built, with people on the hard cases only.</li>
       </ul>
     </div>
   </section>
 
-  <!-- ============ PRACTICES ============ -->
-  <section class="practices" id="practices" aria-labelledby="practices-title">
+  <!-- ============ WHAT I DO ============ -->
+  <section class="work" id="work" aria-labelledby="work-title">
     <div class="wrap">
-      <div class="section-head">
-        <h2 class="section-title" id="practices-title">Three practices, one operator</h2>
-        <p class="section-lede">Partnerships bring people in, the community keeps them, and the AI I build runs the work at a scale a small team couldn't.</p>
-      </div>
-      <div class="practices__grid">
-        <div class="practice">
-          <h3 class="practice__title">Partnerships</h3>
-          <ul class="practice__list">
-            <li>Brought CoreDAO, KGen, Jigen Labs, AVAX, Core and Helium Deploy on as WARP Chain partners.</li>
-            <li>Shaped mb.io's affiliate, referral and retention features with the product team, from competitor analysis to structure.</li>
-            <li>Ten years of solution architecture and technical negotiation for Apple's core business clients.</li>
-          </ul>
-        </div>
-        <div class="practice">
-          <h3 class="practice__title">Community</h3>
-          <ul class="practice__list">
-            <li>Ran mb.io's community on Telegram, Discord and X under a policy I wrote.</li>
-            <li>Over 1,000 hours of podcasts hosted and produced at Mixie, plus live event coverage and X Spaces.</li>
-            <li>Led mb.io marketing and content, including a KOL programme of 500+ creator activations.</li>
-          </ul>
-        </div>
-        <div class="practice">
-          <h3 class="practice__title">AI</h3>
-          <ul class="practice__list">
-            <li>Compliance guardrails on every channel, so any reply drifting into price or market talk was replaced before it went out.</li>
-            <li>A deal-flow agent and CRM that kept every partnership deal's status current.</li>
-            <li>Internal apps for operations, compliance, legal and governance, and AI coaching for five departments.</li>
-          </ul>
-        </div>
-      </div>
+      <h2 class="section-title" id="work-title">What I do</h2>
+      <article class="job">
+        <h3 class="job__name">Partnerships</h3>
+        <p class="job__lead">I find the partner, negotiate the terms and build the programme around them.</p>
+        <ul class="job__proof">
+          <li>Secured WARP Chain's foundational partners, CoreDAO, KGen and Jigen Labs, and negotiated AVAX, Core and Helium Deploy onto the platform.</li>
+          <li>Built the streamer programme at Chips.gg from nothing and ran it on a $300K monthly budget.</li>
+          <li>Shaped mb.io's affiliate, referral and retention features with the product team, from competitor analysis to structure.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <h3 class="job__name">Community</h3>
+        <p class="job__lead">I write the policy, run the channels and host the shows.</p>
+        <ul class="job__proof">
+          <li>Ran mb.io's community across Telegram, Discord and X.</li>
+          <li>Hosted and produced over 1,000 hours of podcasts at Mixie, with several broadcasts a day.</li>
+          <li>Led mb.io's marketing and content, including a KOL programme of 500+ creator activations.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <h3 class="job__name">AI</h3>
+        <p class="job__lead">I design fully agentic systems, automations and dashboards, and get teams using them.</p>
+        <ul class="job__proof">
+          <li>Built internal apps for the operations, compliance, legal and governance teams.</li>
+          <li>Put compliance guardrails on every channel, so a reply drifting into price talk was replaced before it went out.</li>
+          <li>Coached five departments on using AI in their own work.</li>
+        </ul>
+      </article>
     </div>
   </section>
 
@@ -193,8 +187,8 @@
   <section class="ai" id="ai" aria-labelledby="ai-title">
     <div class="wrap">
       <div class="section-head section-head--stack">
-        <h2 class="section-title" id="ai-title">AI in practice</h2>
-        <p class="section-lede">Three systems I built and ran, shown with demo data: the community agent, the deal-flow CRM and the knowledge base behind them.</p>
+        <h2 class="section-title" id="ai-title">Three AI systems I built and ran</h2>
+        <p class="section-lede">Pick one to see what comes in and what the system does with it. The messages are demo data, because the real ones stay private.</p>
       </div>
 
       <div class="ai__grid">
@@ -207,7 +201,7 @@
 
           <div class="demo" id="demo-community" role="tabpanel" aria-labelledby="tab-community" tabindex="0">
             <div class="panel__head">
-              <p class="panel__title"><span class="dot" aria-hidden="true"></span>Community agent</p>
+              <p class="panel__title"><span class="dot" aria-hidden="true"></span><span><span class="nojs">Community agent: </span>Answers members and moderates the channels, day and night</span></p>
               <button class="btn btn--quiet btn--sm" type="button" data-replay hidden><svg class="icon" aria-hidden="true"><use href="#i-replay"/></svg><span data-replay-label>Replay</span></button>
             </div>
             <table class="feed">
@@ -230,7 +224,7 @@
 
           <div class="demo" id="demo-crm" role="tabpanel" aria-labelledby="tab-crm" tabindex="0">
             <div class="panel__head">
-              <p class="panel__title"><span class="dot" aria-hidden="true"></span>Deal-flow CRM</p>
+              <p class="panel__title"><span class="dot" aria-hidden="true"></span><span><span class="nojs">Deal-flow CRM: </span>Turns event lists and deal chats into a live pipeline</span></p>
               <button class="btn btn--quiet btn--sm" type="button" data-replay hidden><svg class="icon" aria-hidden="true"><use href="#i-replay"/></svg><span data-replay-label>Replay</span></button>
             </div>
             <table class="feed">
@@ -245,15 +239,15 @@
               </tbody>
             </table>
             <ul class="demo__points">
-              <li><b>Built from raw lists.</b> Event registrants became a clean, enriched base that sales and partnerships worked from.</li>
-              <li><b>The agent keeps it current.</b> It reads deal chats on Telegram and updates each deal's stage and next step on its own.</li>
               <li><b>Adopted by the business.</b> It became the CRM the sales and partnerships teams worked from.</li>
+              <li><b>The agent keeps it current.</b> It reads deal chats on Telegram and updates each deal's stage and next step on its own.</li>
+              <li><b>Built from raw lists.</b> Event registrants became one clean, enriched contact base.</li>
             </ul>
           </div>
 
           <div class="demo" id="demo-knowledge" role="tabpanel" aria-labelledby="tab-knowledge" tabindex="0">
             <div class="panel__head">
-              <p class="panel__title"><span class="dot" aria-hidden="true"></span>Knowledge base</p>
+              <p class="panel__title"><span class="dot" aria-hidden="true"></span><span><span class="nojs">Knowledge base: </span>Captures what people learn, so the next project starts with it</span></p>
               <button class="btn btn--quiet btn--sm" type="button" data-replay hidden><svg class="icon" aria-hidden="true"><use href="#i-replay"/></svg><span data-replay-label>Replay</span></button>
             </div>
             <table class="feed">
@@ -269,57 +263,27 @@
             </table>
             <ul class="demo__points">
               <li><b>Nothing shared gets lost.</b> The group's AI channel was captured, sorted and synced to a shared tracker every day.</li>
-              <li><b>Knowledge compounds.</b> My own base of 8,000+ notes means each project starts from what the last one learned.</li>
-              <li><b>One source of truth.</b> Every model I use reads the same knowledge base, so they all work from the same facts.</li>
+              <li><b>Knowledge compounds.</b> Every model I use reads the same base of 8,000+ notes, so each project starts from what the last one learned.</li>
             </ul>
           </div>
 
-          <p class="panel__note">Demo data written for this page. The real systems ran at mb.io and in my own setup, and their data stays private.</p>
         </div>
       </div>
 
       <div class="setup" id="setup">
-        <div class="section-head section-head--sub">
+        <div>
           <h3 class="sub-title">How I work with AI every day</h3>
-          <p class="section-lede">I run several AI models as one system, with the right model on each job and a second one checking the work. It's how I'd set AI up for a team.</p>
+          <p>I run several models as one system, with the right one on each job and a second one checking the work. It's how I'd set AI up for a team.</p>
+          <p>Every commit is also scanned for leaked credentials and compromised packages.</p>
         </div>
-        <table class="routing">
-          <caption class="sr">Which model handles which kind of task</caption>
-          <thead><tr><th scope="col">Work</th><th scope="col">Model</th><th scope="col">Why</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Planning and building</th><td><span class="model">Claude</span></td><td>Leads the work</td></tr>
-            <tr><th scope="row">Reviewing every change</th><td><span class="model">GPT, through Codex</span></td><td>An independent second opinion</td></tr>
-            <tr><th scope="row">Large scans and research</th><td><span class="model">Gemini</span></td><td>Reads at scale</td></tr>
-            <tr><th scope="row">Drafts and bulk text</th><td><span class="model">MiniMax</span></td><td>Speed and cost</td></tr>
-            <tr><th scope="row">Private and offline work</th><td><span class="model">Open models, local</span></td><td>Nothing leaves my machine</td></tr>
-          </tbody>
-        </table>
-        <ul class="setup__facts">
-                    <li><b>Safe enough for a regulated business.</b> A second model reviews every change, and every commit is scanned for leaked credentials and compromised packages.</li>
-          <li><b>More output without more headcount.</b> Parallel agents take on big jobs, and an independent model checks their work.</li>
-        </ul>
+        <dl class="models">
+          <div><dt>Claude</dt><dd>Plans and builds</dd></div>
+          <div><dt>GPT</dt><dd>Reviews every change</dd></div>
+          <div><dt>Gemini</dt><dd>Large scans and research</dd></div>
+          <div><dt>MiniMax</dt><dd>Drafts and bulk text</dd></div>
+          <div><dt>Local open models</dt><dd>Private and offline work</dd></div>
+        </dl>
       </div>
-    </div>
-  </section>
-
-  <!-- ============ EVENTS ============ -->
-  <section class="events" id="events" aria-labelledby="events-title">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="section-title" id="events-title">On the circuit</h2>
-        <p class="section-lede">Industry events, who I was there for, and my role.</p>
-      </div>
-      <table class="events__table">
-        <caption class="sr">Events where I had a role, who I was there for, and the role</caption>
-        <thead><tr><th scope="col">Event</th><th scope="col">For</th><th scope="col">Role</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Philippine Blockchain Week</th><td>mb.io</td><td>On stage</td></tr>
-          <tr><th scope="row">Istanbul Blockchain Week</th><td>mb.io (sponsor)</td><td>Hosted the VIP reception</td></tr>
-          <tr><th scope="row">Dubai Future Finance Week</th><td>mb.io</td><td>Represented the company</td></tr>
-          <tr><th scope="row">NFT NYC Preshow, Philippine Blockchain Week, BNV</th><td>Temple Media</td><td>Live coverage, producer and host</td></tr>
-        </tbody>
-      </table>
-      <p class="events__also">Also at Consensus Hong Kong, RWA Summit Dubai, Token2049 and Paris Blockchain Week.</p>
     </div>
   </section>
 
@@ -333,7 +297,7 @@
           <div class="itin__body">
             <h3 class="itin__role">Head of Community &amp; AI Innovation</h3>
             <p class="itin__org">mb.io, MultiBank Group's Web3 arm</p>
-            <p>Led community and, from September 2026, marketing and content, and shaped the affiliate, referral and retention features with product. Built the agents, CRM and internal apps the group's teams worked on.</p>
+            <p>Led community and, from September 2026, marketing and content as well. Built the AI agents, CRM and internal apps the group's teams worked on.</p>
           </div>
         </li>
         <li class="itin__leg">
@@ -342,11 +306,11 @@
             <h3 class="itin__role">Web3 growth, partnerships and media</h3>
             <p class="itin__org">Roles at five Web3 companies</p>
             <dl class="itin__gigs">
-              <div><dt>WARP Chain</dt><dd>Advisor. Foundational partnerships, the Capital Guilds Program and the weekly show No Cap Gaming.</dd></div>
-              <div><dt>Chips.gg</dt><dd>Streamer Partnerships Manager. Built the streamer programme and ran it on a $300K monthly budget.</dd></div>
-              <div><dt>Mixie</dt><dd>Chief of Staff and Head of Operations. Ran operations, and hosted and produced over 1,000 hours of podcasts.</dd></div>
-              <div><dt>Temple Media</dt><dd>Co-Founder. Built Jigen Labs' broadcast division and covered major Web3 events live.</dd></div>
-              <div><dt>Web3X</dt><dd>Show Host of a recurring Web3 show.</dd></div>
+              <div><dt>WARP Chain</dt><dd><b>Advisor</b>Ran the foundational partnerships, designed the Capital Guilds Program and advised on go-to-market.</dd></div>
+              <div><dt>Chips.gg</dt><dd><b>Streamer Partnerships Manager</b>Negotiated affiliate and sponsorship deals, and managed streamers against engagement, retention and conversion targets.</dd></div>
+              <div><dt>Mixie</dt><dd><b>Chief of Staff and Head of Operations</b>Ran daily operations, payroll and coordination across teams.</dd></div>
+              <div><dt>Temple Media</dt><dd><b>Co-Founder</b>Built and ran Jigen Labs' in-house broadcast division.</dd></div>
+              <div><dt>Web3X</dt><dd><b>Show Host</b>Hosted a recurring Web3 show.</dd></div>
             </dl>
           </div>
         </li>
@@ -355,7 +319,7 @@
           <div class="itin__body">
             <h3 class="itin__role">Sales Project Manager, ICT Officer</h3>
             <p class="itin__org">EUSIDER S.p.A.</p>
-            <p>Delivered the group's e-commerce platform and a sales commission app, and owned its IT decisions.</p>
+            <p>Delivered the group's e-commerce platform and a sales commission app, and owned its IT infrastructure decisions, contracts and purchasing.</p>
           </div>
         </li>
         <li class="itin__leg">
@@ -363,11 +327,11 @@
           <div class="itin__body">
             <h3 class="itin__role">Account Manager</h3>
             <p class="itin__org">Apple</p>
-            <p>Solution architecture and technical negotiation for Apple's core business clients.</p>
+            <p>Led solution architecture and technical negotiations for Apple's core business clients for more than ten years.</p>
           </div>
         </li>
         <li class="itin__leg itin__leg--quiet">
-          <p class="itin__when">2001 to 2008</p>
+          <p class="itin__when">2004 to 2008</p>
           <div class="itin__body">
             <h3 class="itin__role">Earlier</h3>
             <p>IT and business development roles in Italy and Poland. Diploma in Business Economics, 2001.</p>
@@ -382,12 +346,29 @@
     </div>
   </section>
 
+  <!-- ============ EVENTS ============ -->
+  <section class="events" id="events" aria-labelledby="events-title">
+    <div class="wrap events__grid">
+      <div>
+        <h2 class="section-title" id="events-title">On stage and on air</h2>
+        <p class="events__also">I also attended Consensus Hong Kong, RWA Summit Dubai, Token2049 and Paris Blockchain Week.</p>
+      </div>
+      <ul class="credits">
+        <li><b>Spoke on stage for mb.io</b><span>Philippine Blockchain Week</span></li>
+        <li><b>Hosted mb.io's VIP reception</b><span>Istanbul Blockchain Week</span></li>
+        <li><b>Represented mb.io</b><span>Dubai Future Finance Week</span></li>
+        <li><b>Produced and hosted live coverage</b><span>NFT NYC Preshow, Philippine Blockchain Week and BNV, for Temple Media</span></li>
+        <li><b>Created and hosted No Cap Gaming</b><span>WARP Chain's weekly show, 15 weeks in a row</span></li>
+      </ul>
+    </div>
+  </section>
+
   <!-- ============ CONTACT ============ -->
   <section class="contact" id="contact" aria-labelledby="contact-title">
     <div class="wrap contact__grid">
       <div>
         <h2 class="contact__title" id="contact-title">Let's talk</h2>
-        <p class="contact__lede">Hiring for partnerships, community, ecosystem, growth, marketing or AI innovation? I'm open to new roles in Dubai, hybrid or remote.</p>
+        <p class="contact__lede">I'm open to new roles in partnerships, community, marketing and AI innovation, in Dubai or remote.</p>
       </div>
       <div class="contact__side">
         <a class="contact__addr" href="#contact" data-mail><span data-mail-text>Email</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
@@ -396,8 +377,8 @@
           <button class="btn btn--light" type="button" data-copy hidden><span class="swap" aria-hidden="true"><svg class="icon swap__a"><use href="#i-copy"/></svg><svg class="icon swap__b"><use href="#i-check"/></svg></span><span data-copy-label>Copy email</span></button>
           <a class="btn btn--outline" href="https://www.linkedin.com/in/alfredogalli83" rel="me noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-in"/></svg><span>LinkedIn</span><span class="sr"> (opens in a new tab)</span></a>
           <a class="btn btn--outline" href="https://x.com/GRIMLINX" rel="me noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg><span>@GRIMLINX</span><span class="sr"> on X (opens in a new tab)</span></a>
-          <a class="btn btn--outline" href="/cv/Alfredo_Galli_CV_Community.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg><span>CV, community roles</span><span class="sr">, PDF</span></a>
-          <a class="btn btn--outline" href="/cv/Alfredo_Galli_CV_AI.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg><span>CV, AI roles</span><span class="sr">, PDF</span></a>
+          <a class="btn btn--outline" href="/cv/Alfredo_Galli_CV_Community.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg><span>Community and partnerships CV</span><span class="sr">, PDF</span></a>
+          <a class="btn btn--outline" href="/cv/Alfredo_Galli_CV_AI.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg><span>AI CV</span><span class="sr">, PDF</span></a>
         </div>
       </div>
     </div>

@@ -115,10 +115,10 @@
         for (const row of rows) {
           if (!live()) return;
           row.classList.add("is-now");
-          await wait(900);
+          await wait(420);
           if (!live()) return;
           row.classList.remove("is-wait");
-          await wait(700);
+          await wait(320);
           if (!live()) return;
           row.classList.remove("is-now");
         }
@@ -176,6 +176,15 @@
       }, { rootMargin: "0px 0px -35% 0px" }); // starts once the panel's top reaches the upper part of the screen
       io.observe(demo);
     }
+  }
+
+  /* ---------- phone menu: close after a choice, on Escape and on a tap outside ---------- */
+
+  const menu = d.querySelector("[data-menu]");
+  if (menu) {
+    menu.addEventListener("click", (e) => { if (e.target.closest("a")) menu.open = false; });
+    d.addEventListener("click", (e) => { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+    d.addEventListener("keydown", (e) => { if (e.key === "Escape" && menu.open) { menu.open = false; menu.querySelector("summary").focus(); } });
   }
 
   /* ---------- nav: mark the section in view ---------- */
